@@ -1,10 +1,14 @@
 node_modules/
 .env
 credentials.json
-leads.csv
+.local-sheets.json
+
+# Generated pipeline output at the repo root. The committed snapshot under
+# examples/ is deliberately NOT ignored — hence the leading slashes.
+/leads.csv
+/sequences/
+/meetings/
+/meeting-briefs/
 *.xlsx
-meeting-briefs/
-meetings/
-sequences/
 *.pptx
 .DS_Store

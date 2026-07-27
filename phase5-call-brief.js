@@ -17,6 +17,7 @@ const sheets = require('./sheets.js');
 const LEAD_ID = process.argv[2] || 'L001';
 const ICP     = JSON.parse(fs.readFileSync('./icp-config.json'));
 const OUT_DIR = path.join(__dirname, 'meeting-briefs');
+fs.mkdirSync(OUT_DIR, { recursive: true });
 
 // ── Column maps ───────────────────────────────────────────────────────────────
 const L = {

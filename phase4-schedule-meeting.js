@@ -15,6 +15,7 @@ const sheets = require('./sheets.js');
 
 const LEAD_ID    = process.argv[2] || 'L001';
 const MEETINGS   = path.join(__dirname, 'meetings');
+fs.mkdirSync(MEETINGS, { recursive: true });
 
 // Profile column indexes (phase2-enrich-profiles.js)
 const P = {

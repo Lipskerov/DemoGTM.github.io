@@ -23,6 +23,7 @@ const ICP      = JSON.parse(fs.readFileSync('./icp-config.json'));
 const MIN_WARM = parseInt(process.argv.find(a => a.startsWith('--min-warm'))?.split('=')[1] ?? '50', 10);
 const DRY_RUN  = process.argv.includes('--dry-run');
 const SEQ_DIR  = path.join(__dirname, 'sequences');
+fs.mkdirSync(SEQ_DIR, { recursive: true });
 
 // Touch cadence (day offsets from today)
 const CADENCE = [0, 3, 7, 13, 20]; // Day 1, 4, 8, 14, 21

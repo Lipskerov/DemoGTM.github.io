@@ -3,16 +3,17 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "demo": "bash run-demo.sh",
+    "demo:clean": "rm -rf .local-sheets.json sequences meetings meeting-briefs"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "dotenv": "^16.6.1",
     "googleapis": "^171.4.0",
     "pptxgenjs": "^4.0.1",
     "xlsx": "^0.18.5"
   },
-  "description": ""
+  "description": "5-phase outbound GTM pipeline for B2B biotech sales"
 }

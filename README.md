@@ -26,6 +26,24 @@ Google Sheets is the shared data store with 4 tabs: **Lead Master**, **Person Pr
 
 ICP logic is fully config-driven via `icp-config.json`.
 
+## See it run — no keys required
+
+```bash
+npm install
+npm run demo
+```
+
+That drives all five phases against five fictional leads using a local JSON file instead of
+Google Sheets, and writes 25 email touches, 5 scheduling packs, and 5 pre-call briefs.
+
+A committed snapshot of exactly that run lives in **[`examples/`](examples/)** — start with
+[`examples/meeting-briefs/L002_brief.md`](examples/meeting-briefs/L002_brief.md) for the
+deepest artifact, or diff `examples/sequences/L001_touch1.md` against `L004_touch1.md` to see
+persona and warm-score branching change the copy.
+
+The five leads span all three ICPs, all three persona types, and four timezones; one has no
+funding or hiring signal so the cold path is visible too.
+
 ## Setup
 
 ### 1. Install dependencies
@@ -53,6 +71,9 @@ cp .env.example .env
 Edit `icp-config.json` to match your product, ICPs, and value proposition.
 
 ## Running the pipeline
+
+Every command below talks to Google Sheets by default. Prefix any of them with
+`SHEETS_BACKEND=local` to run against a local JSON file instead — no credentials, no API calls.
 
 ```bash
 # Phase 1: Pull leads from Apollo → Google Sheets
@@ -83,6 +104,9 @@ node phase5-call-brief.js L001
 - `sequences/[lead_id]_touch[1-5].md` — personalised email copy
 - `meetings/[lead_id]_scheduling.md` — scheduling email + calendar invite
 - `meeting-briefs/[lead_id]_brief.md` — 8-section pre-call intelligence brief
+
+These are gitignored at the repo root (they'd be real prospect data in production). The
+`examples/` folder holds a committed run against fictional leads instead.
 
 ## Slide generators
 
