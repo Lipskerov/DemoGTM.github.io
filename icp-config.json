@@ -1,0 +1,18 @@
+{
+  "company": "Northwind Bio",
+  "product": "AI-powered Bioprocess Digital Twin platform",
+  "value_prop": "70% fewer experiments, faster scale-up, consistent quality",
+  "case_study": "Cultivate Foods — 80% reduction in trial-and-error experiments",
+  "icps": [
+    { "id": "icp1", "name": "Cell Cultivators",
+      "roles": ["Head of R&D","CTO","VP Research"],
+      "pain_points": ["scale-up failure","trial-and-error cost","slow dev cycles"] },
+    { "id": "icp2", "name": "Biopharma Ops",
+      "roles": ["VP Manufacturing","Director Process Dev"],
+      "pain_points": ["FDA compliance","batch variability","scale-up risk"] },
+    { "id": "icp3", "name": "Alt Protein Builders",
+      "roles": ["Founder","CEO","Head of Bioprocess"],
+      "pain_points": ["yield optimization","cost reduction","process scale-up"] }
+  ],
+  "competitors": ["SpectraLine Bio","Benchtop Systems MicroBR","Meridian CDMO"]
+}
